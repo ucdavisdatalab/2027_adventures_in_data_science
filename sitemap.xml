@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="http://pre.render/sitemap_style.xsl" ?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>http://pre.render</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/required-software</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week01/research-lifecycle</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week01/interacting-with-computers</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week01/browsing-files</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week01/other-commands</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week01/editing-files</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week02/version-control-systems</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week02/git-basics</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week02/remote-repositories</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week02/the-git-workflow</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week02/environment-managers</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week02/pixi-basics</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/week02/python-packages</loc>
+  </url>
+</urlset>
